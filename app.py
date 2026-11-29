@@ -1,6 +1,6 @@
 """
 Flask Web Application for Chest X-Ray Classifier
-Ministria e Shëndetësisë - Republika e Shqipërisë
+Proposal-stage prototype; not affiliated with or endorsed by any government body
 """
 
 from flask import Flask, render_template, request, jsonify

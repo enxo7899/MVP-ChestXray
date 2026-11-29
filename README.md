@@ -11,7 +11,7 @@ license: mit
 
 # Chest X-ray Pathology Classifier
 
-Proposal-stage prototype built for Albania's Ministry of Health: upload a chest X-ray and get likelihood scores for 18 pathologies in about 2–3 seconds, with an Albanian clinician-facing interface.
+A proposal-stage prototype prepared for a public-health pitch; not affiliated with or endorsed by any government body. Upload a chest X-ray and get likelihood scores for 18 pathologies in about 2–3 seconds, with an Albanian clinician-facing interface.
 
 **Live demo:** https://huggingface.co/spaces/enxo7899/MVP_MSH
 
@@ -49,4 +49,4 @@ Dockerfile
 ```
 
 ---
-*Shqip:* Klasifikues prototip i patologjive në radiografitë e gjoksit, i zhvilluar për Ministrinë e Shëndetësisë. Rezultatet janë sugjerime dhe duhet të vlerësohen nga një radiolog i kualifikuar.
+*Shqip:* Klasifikues prototip i patologjive në radiografitë e gjoksit, në fazë propozimi, i përgatitur për një prezantim në shëndetin publik; nuk është i lidhur me asnjë institucion qeveritar dhe nuk është i miratuar prej tyre. Rezultatet janë sugjerime dhe duhet të vlerësohen nga një radiolog i kualifikuar.
